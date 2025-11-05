@@ -1,0 +1,29 @@
+body {
+    .container {
+        width: 80%;      
+        margin: 0  auto;   
+        min-height: 300px;
+    }
+    
+    header {
+        height: 500px;
+        
+    }
+    
+    main {
+        background-color: #037;
+    }
+    
+    footer {
+        height: 275px;
+    }
+    
+    color: #0FF;
+    background-image: url('images/fountain.gif');
+        background-size: 100% 100%;
+        background-repeat: no-repeat;
+    font-family:'Courier New', Courier, monospace;
+    a:visited {
+        color: #F5F; /* This will make visited links a light magenta, making them easier to see against a dark background*/
+    }
+}

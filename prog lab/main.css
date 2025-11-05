@@ -1,14 +1,28 @@
 body {
         @font-face {
-            font-family: 'Determination'; /* Define a name for your font */
-            src: url('detr.ttf') format('truetype');
+            font-family: 'Determination'; 
+            src: url('fonts/detr.ttf') format('truetype');
             font-weight: normal;
             font-style: normal;
         }
 
+        .container {
+            width: 1200px;      
+            margin: 0 auto;   
+            min-height: 300px;
+        }
+
+        header {
+            height: 120px;
+        }
+
+        footer {
+            height: 50px;
+        }
+
         background-color: #000;
         color: #fff;
-        font-family: 'Determination';
+        font-family: 'Determination', sans-serif;
         a:visited {
             color: #AA55AA; /* This will make visited links a light magenta, making them easier to see against a dark background*/
         }
