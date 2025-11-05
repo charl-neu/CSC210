@@ -2,21 +2,15 @@
 <html> 
     <head> 
         <title>Lets Go Gambling!</title>
-        <style>
-
-        </style>
+        <link rel="stylesheet" type="text/css" href="guesstyle.css">
     </head>
     <body>
-        <header>
-
-        </header>
-        <main>
-            <h1>Guess a number between 1 and 100!</h1>
-            <input type="text" id="my_input">
-            <div id="my_button" class="btn">Submit</div>
-        </main>
-        <footer>
-
-        </footer>
+        <h1>Guess a number between 1 and 100!</h1>
+        <input type="number" id="my_input">
+        <div id="guess_button" class="btn">Submit</div>
+        <div id="reset_button" class="btn">Reset</div>
+        <script src="guesser.js"></script>
+        <p id="result">Awaiting Input...</p>
+        <img id="victory" src="dancing.gif" style="visibility: hidden;" >
     </body>
 </html>
